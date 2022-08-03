@@ -6,4 +6,4 @@ Welcome to the mescroll wiki!
 
 [User-Stories](https://github.com/joshsalcido/MeScroll/wiki/User-Stories)
 
-[User Stories](https://github.com/joshsalcido/MeScroll/wiki/WireFrames)
+[WireFrames](https://github.com/joshsalcido/MeScroll/wiki/WireFrames)
